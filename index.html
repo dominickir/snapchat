@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: linear-gradient(135deg, #FFFC00, #FFE600);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #000;
+            font-size: 28px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .snap-btn {
+            background-color: #000;
+            color: #FFFC00;
+            border: none;
+            padding: 20px 40px;
+            font-size: 75px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            margin-top: 20px;
+        }
+
+        .snap-btn:hover {
+            transform: scale(1.1);
+            background-color: #222;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sæt dit brugernavn ind efter /add/ -->
+    <button class="snap-btn" onclick="window.open('https://www.snapchat.com/web', '_blank')">
+        Åbn min Snapchat
+    </button>
+
+</body>
+</html>
